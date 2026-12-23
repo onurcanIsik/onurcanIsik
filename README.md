@@ -77,6 +77,14 @@ I design, build and ship my own apps with Flutter and Go.
 </tr>
 </table>
 
+## 🔐 Learning offensive security
+
+I'm expanding from building apps to breaking and securing them, starting with web security and penetration testing. I log what I learn, the commands I run and the scripts I write in **[offensive-security-journey](https://github.com/onurcanIsik/offensive-security-journey)**.
+
+- ✅ **[OverTheWire: Bandit](https://overthewire.org/wargames/bandit/)**: completed, levels 0 to 34
+- 🚧 **[OverTheWire: Natas](https://overthewire.org/wargames/natas/)**: web security, in progress
+- 🧰 **[blind_sql.py](https://github.com/onurcanIsik/offensive-security-journey/blob/main/tools/blind_sql.py)**: a blind SQL injection script I wrote while learning
+
 ## 🧪 Also built
 
 - **DASH**: concurrent API health monitoring and uptime checker, built with Go
