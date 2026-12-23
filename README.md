@@ -12,13 +12,13 @@ I design, build and ship my own apps with Flutter and Go.
 
 </div>
 
-## 🎬 Open source: Reji
+## 🎬 Featured project: Reji
 
-<a href="https://github.com/onurcanIsik/Reji"><img src="https://raw.githubusercontent.com/onurcanIsik/Reji/main/docs/images/editor.png" alt="The Reji video editor"></a>
+<a href="https://github.com/onurcanIsik/Reji"><img src="https://raw.githubusercontent.com/onurcanIsik/Reji/main/docs/images/editor.en.png" alt="The Reji video editor"></a>
 
 **[Reji](https://github.com/onurcanIsik/Reji) makes promo videos and store screenshots for your Flutter app.** Pick your project folder and your own Claude Code writes the script, records the scenes in the simulator, adds the voiceover and edits the video. You watch it live and change anything you like.
 
-`macOS` `Flutter` `MCP` `MIT` · Ideas, bug reports and pull requests are welcome.
+`macOS` `Flutter` `MCP` `Source available` · Ideas, bug reports and pull requests are welcome.
 
 ## 📱 Apps
 
